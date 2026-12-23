@@ -24,7 +24,7 @@ A tactic is the attacker's goal at a stage of an intrusion (the "why"). A techni
 | 11 | Collection | Gather the data of interest | Files taken from a file transfer product (MOVEit) |
 | 12 | Command and Control | Communicate with compromised systems | Backdoor contacting attacker servers (SolarWinds) |
 | 13 | Exfiltration | Move data out | Large data volumes taken from cloud storage (Telus Digital) |
-| 14 | Impact | Disrupt, destroy, or extort | Disk wiping (Shamoon, NotPetya) or encryption (WannaCry, Colonial) |
+| 14 | Impact | Disrupt, destroy, or extort | Disk wiping (Shamoon, NotPetya) or encryption (WannaCry, Colonial) | [Attack Tactics](./10-attack-tactics) | Attacker tactics based on MITRE ATT&CK, incident mapping, and threat actor profiles |
 
 ## In this section
 - [Incident mapping](./incident-mapping.md): how each case study fits the tactics.
